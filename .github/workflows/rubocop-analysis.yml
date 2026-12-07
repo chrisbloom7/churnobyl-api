@@ -4,7 +4,7 @@ on: [push]
 
 jobs:
   rubocop:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
 
@@ -15,7 +15,7 @@ jobs:
     - name: Set up Ruby
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: 3.0
+        ruby-version: .ruby-version
 
     # This step is not necessary if you add the gem to your Gemfile
     - name: Install Code Scanning integration

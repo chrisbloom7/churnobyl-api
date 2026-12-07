@@ -21,3 +21,8 @@
 
 # Ignore master key for decrypting credentials and more.
 /config/master.key
+
+# Claude Code personal settings
+/.claude/settings.local.json
+CLAUDE.local.md
+/.remember/

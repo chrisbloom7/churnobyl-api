@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module EthnicFeature
   HEADINGS = %w[1D6 RESULT].freeze
   TABLE = {
@@ -7,5 +9,5 @@ module EthnicFeature
     4 => 'Latin/Indigenous/American',
     5 => 'Mediterranean/Middle Eastern',
     6 => 'Polynesian/Indigenous Australian'
-  }
+  }.freeze
 end

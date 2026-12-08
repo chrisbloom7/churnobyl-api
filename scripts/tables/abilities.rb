@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module Abilities
   TABLE = [
     %w[3D6 ROLL ABILITY SCORE],
@@ -17,5 +19,5 @@ module Abilities
     %w[16 3],
     %w[17 3],
     %w[18 4]
-  ]
+  ].freeze
 end

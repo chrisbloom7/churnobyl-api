@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module Attitude
   # Social Encounters, page 103
   RULE = <<~DESC
@@ -26,13 +28,13 @@ module Attitude
 
   DESCRIPTION_VERY_FRIENDLY = 'The very friendly NPC is exceptionally welcoming, and provides gestures of respect or hospitality without being prompted. The NPC may provide extraordinary help, though nothing that contradicts their values. This is a rare spontaneous impression, and the GM should come up with a specific reason why any first impression would get a Very Friendly response. A negative variation of Very Friendly is *Terrified*, where the NPC anxiously does anything possible to avoid a perceived (or very real) threat. Once the threat is gone and the NPC feels safe, their attitude shifts to Very Hostile.'
 
-  ATTITUDE_VERY_HOSTILE =  { label: 'Very Hostile',  modifier: '-3', description: DESCRIPTION_VERY_HOSTILE }
-  ATTITUDE_HOSTILE =       { label: 'Hostile',       modifier: '-2', description: DESCRIPTION_HOSTILE }
-  ATTITUDE_STANDOFFISH =   { label: 'Standoffish',   modifier: '-1', description: DESCRIPTION_STANDOFFISH }
-  ATTITUDE_NEUTRAL =       { label: 'Neutral',       modifier: '+0', description: DESCRIPTION_NEUTRAL }
-  ATTITUDE_OPEN =          { label: 'Open',          modifier: '+1', description: DESCRIPTION_OPEN }
-  ATTITUDE_FRIENDLY =      { label: 'Friendly',      modifier: '+2', description: DESCRIPTION_FRIENDLY }
-  ATTITUDE_VERY_FRIENDLY = { label: 'Very Friendly', modifier: '+3', description: DESCRIPTION_VERY_FRIENDLY }
+  ATTITUDE_VERY_HOSTILE =  { label: 'Very Hostile',  modifier: '-3', description: DESCRIPTION_VERY_HOSTILE }.freeze
+  ATTITUDE_HOSTILE =       { label: 'Hostile',       modifier: '-2', description: DESCRIPTION_HOSTILE }.freeze
+  ATTITUDE_STANDOFFISH =   { label: 'Standoffish',   modifier: '-1', description: DESCRIPTION_STANDOFFISH }.freeze
+  ATTITUDE_NEUTRAL =       { label: 'Neutral',       modifier: '+0', description: DESCRIPTION_NEUTRAL }.freeze
+  ATTITUDE_OPEN =          { label: 'Open',          modifier: '+1', description: DESCRIPTION_OPEN }.freeze
+  ATTITUDE_FRIENDLY =      { label: 'Friendly',      modifier: '+2', description: DESCRIPTION_FRIENDLY }.freeze
+  ATTITUDE_VERY_FRIENDLY = { label: 'Very Friendly', modifier: '+3', description: DESCRIPTION_VERY_FRIENDLY }.freeze
 
   # TODO:
   # - subclass that includes way to select from a range in a TABLE, `h[h.keys.select { |r| r.cover?(2) }]`
@@ -48,5 +50,5 @@ module Attitude
     12..14 => ATTITUDE_OPEN,
     15..17 => ATTITUDE_FRIENDLY,
     18 => ATTITUDE_VERY_FRIENDLY
-  }
+  }.freeze
 end

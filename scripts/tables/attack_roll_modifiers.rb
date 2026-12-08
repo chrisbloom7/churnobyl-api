@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module AttackRollModifiers
   TABLE = [
     %w[MODIFIER CIRCUMSTANCE],
@@ -10,5 +12,5 @@ module AttackRollModifiers
     ['+1', 'Attacker is on higher ground. Defender is prone. Melee attacker and allies outnumber defender 2 to 1.'],
     ['+2', 'Melee attacker and allies outnumber defender 3 to 1. Defender is drunk.'],
     ['+3', 'Defender is unaware of the attack.']
-  ]
+  ].freeze
 end

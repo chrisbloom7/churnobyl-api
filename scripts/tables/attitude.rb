@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+# rubocop:disable Layout/LineLength -- the rules text below is quoted verbatim, one paragraph per line
 module Attitude
   # Social Encounters, page 103
   RULE = <<~DESC
@@ -36,7 +37,7 @@ module Attitude
   ATTITUDE_FRIENDLY =      { label: 'Friendly',      modifier: '+2', description: DESCRIPTION_FRIENDLY }.freeze
   ATTITUDE_VERY_FRIENDLY = { label: 'Very Friendly', modifier: '+3', description: DESCRIPTION_VERY_FRIENDLY }.freeze
 
-  # TODO:
+  # TODO: Ideas for making this table easier to use
   # - subclass that includes way to select from a range in a TABLE, `h[h.keys.select { |r| r.cover?(2) }]`
   # - force check against range min/max, or detect if out of range and force to low/high value
   # - linter that checks that all ranges are exclusive
@@ -52,3 +53,4 @@ module Attitude
     18 => ATTITUDE_VERY_FRIENDLY
   }.freeze
 end
+# rubocop:enable Layout/LineLength

@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+# rubocop:disable Layout/LineLength -- the circumstances text is quoted verbatim
 module AttackRollModifiers
   TABLE = [
     %w[MODIFIER CIRCUMSTANCE],
@@ -14,3 +15,4 @@ module AttackRollModifiers
     ['+3', 'Defender is unaware of the attack.']
   ].freeze
 end
+# rubocop:enable Layout/LineLength

@@ -24,9 +24,10 @@ end
 def in_table_range(result, table)
   table[
     table.keys.detect do |range|
-      if range.is_a?(Range)
+      case range
+      when Range
         range.cover?(result)
-      elsif range.is_a?(Array)
+      when Array
         range.include?(result)
       else
         range == result

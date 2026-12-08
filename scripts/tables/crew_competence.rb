@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module CrewCompetence
   TABLE = [
     %w[COMPETENCE BONUS],
@@ -6,6 +8,6 @@ module CrewCompetence
     %w[Average 2],
     %w[Capable 3],
     %w[Skilled 4],
-    %w[Elite 5],
-  ]
+    %w[Elite 5]
+  ].freeze
 end

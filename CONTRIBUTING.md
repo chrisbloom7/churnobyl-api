@@ -36,8 +36,7 @@ The test suite is RSpec, in `spec/`:
 bundle exec rspec
 ```
 
-Lint with RuboCop (config in `.rubocop.yml`; CI runs it as the `lint` job and `ci-gate` requires it to pass).
-`scripts/` is excluded:
+Lint with RuboCop (config in `.rubocop.yml`; CI runs it as the `lint` job and `ci-gate` requires it to pass):
 
 ```bash
 bundle exec rubocop

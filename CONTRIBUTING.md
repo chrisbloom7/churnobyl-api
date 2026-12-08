@@ -36,8 +36,8 @@ The test suite is RSpec, in `spec/`:
 bundle exec rspec
 ```
 
-Lint with RuboCop (config in `.rubocop.yml`). The codebase currently reports offenses on the latest
-RuboCop, so make sure your change does not add new ones in the files you touch:
+Lint with RuboCop (config in `.rubocop.yml`; CI runs it as the `lint` job and `ci-gate` requires it to pass).
+`scripts/` is excluded:
 
 ```bash
 bundle exec rubocop

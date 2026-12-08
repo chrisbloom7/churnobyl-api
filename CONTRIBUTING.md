@@ -24,8 +24,9 @@ bin/rails db:create db:schema:load db:seed
 ```
 
 CI loads the schema the same way (`db:create db:schema:load`). `bin/setup` and `bin/rails db:prepare` also
-work. Note that `db/schema.rb` includes an `ability_foci` table and some `npcs` columns that no migration
-creates, so migrating an empty database from scratch does not reproduce it exactly; prefer loading the schema.
+work. Migrating an empty database from scratch (`db:create db:migrate`) reproduces `db/schema.rb` too, apart
+from `COLLATE=utf8mb4_0900_ai_ci` in each table's options when the server is MySQL 8.0 (the committed schema
+was dumped on 5.7); don't commit that churn.
 Then start the server with `bin/rails server` (see the README for the endpoints).
 
 ## Tests and lint

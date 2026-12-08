@@ -4,7 +4,7 @@ require 'rails_helper'
 
 RSpec.describe '/v1/collections', type: :request do
   # This should return the minimal set of attributes required to create a valid
-  # NPC. As you add validations to NPC, be sure to
+  # Collection. As you add validations to Collection, be sure to
   # adjust the attributes here as well.
   let(:valid_attributes) do
     skip('Add a hash of valid attributes for your model')

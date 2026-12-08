@@ -23,19 +23,21 @@ bundle install
 bin/rails db:create db:schema:load db:seed
 ```
 
-Use `db:schema:load` rather than `db:prepare` or `bin/setup`: running the migrations from scratch
-currently fails. Then start the server with `bin/rails server` (see the README for the endpoints).
+CI loads the schema the same way (`db:create db:schema:load`). `bin/setup` and `bin/rails db:prepare` also
+work. Note that `db/schema.rb` includes an `ability_foci` table and some `npcs` columns that no migration
+creates, so migrating an empty database from scratch does not reproduce it exactly; prefer loading the schema.
+Then start the server with `bin/rails server` (see the README for the endpoints).
 
 ## Tests and lint
 
-The test suite is RSpec, in `spec/` (the `test/` directory is the unused default Rails scaffold):
+The test suite is RSpec, in `spec/`:
 
 ```bash
 bundle exec rspec
 ```
 
-Lint with RuboCop (config in `.rubocop.yml`). The codebase currently reports offenses on the latest
-RuboCop, so make sure your change does not add new ones in the files you touch:
+Lint with RuboCop (config in `.rubocop.yml`; CI runs it as the `lint` job and `ci-gate` requires it to pass).
+`scripts/` is excluded:
 
 ```bash
 bundle exec rubocop

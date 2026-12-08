@@ -9,5 +9,5 @@ module ShipSize
     ["Gigantic", "250 m", "4d6", "64 (512)", "Cruiser"],
     ["Colossal", "500 m", "5d6", "256 (2,048)", "Battleship"],
     ["Titanic", "1 km+", "6d6", "1024 (8,192)", "Colony generation-ship"],
-  TAB
+  ]
 end

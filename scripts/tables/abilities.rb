@@ -16,6 +16,6 @@ module Abilities
     %w[15 3],
     %w[16 3],
     %w[17 3],
-    %w[18 4],
+    %w[18 4]
   ]
 end

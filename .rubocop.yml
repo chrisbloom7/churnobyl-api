@@ -11,9 +11,6 @@ AllCops:
   - '.git/**/*'
   - 'bin/**/*'
   - 'db/schema.rb'
-  # Standalone generator scripts the app never loads; they predate the style rules (and ship_size.rb
-  # does not parse). Lint them again after cleaning them up.
-  - 'scripts/**/*'
   - 'tmp/**/*'
   - 'vendor/**/*'
   ExtraDetails: true

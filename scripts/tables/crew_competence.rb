@@ -6,6 +6,6 @@ module CrewCompetence
     %w[Average 2],
     %w[Capable 3],
     %w[Skilled 4],
-    %w[Elite 5],
+    %w[Elite 5]
   ]
 end
